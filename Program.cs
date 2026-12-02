@@ -72,6 +72,20 @@
 
 
 
+            #region Question 7
+            // Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref. Call it and print pages afterward. How is the result different from question 5?
+            void AddBonusPagesByRef(ref int pages)
+            {
+                pages += 50;
+            }
+
+            int refPages = 400;
+            AddBonusPagesByRef(ref refPages);
+            Console.WriteLine(refPages); // Prints 450 (ref modifies the original variable)
+            #endregion
+
+
+
 
 
 
