@@ -122,6 +122,18 @@ namespace C50_GSat_Basics04
 
 
 
+            #region Question 10
+            // Write a method PrintBookInfo(string title, int pages = 300) where pages is optional. Call it once with only a title, and once passing both a title and pages.
+            void PrintBookInfo(string title, int pages = 300)
+            {
+                Console.WriteLine($"Title: {title}, Pages: {pages}");
+            }
+
+            PrintBookInfo("Clean Code");
+            PrintBookInfo("C# in Depth", 464);
+            #endregion
+
+
 
 
 
