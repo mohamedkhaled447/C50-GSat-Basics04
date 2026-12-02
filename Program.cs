@@ -1,4 +1,6 @@
-﻿namespace C50_GSat_Basics04
+﻿using System.Diagnostics;
+
+namespace C50_GSat_Basics04
 {
     internal class Program
     {
@@ -82,6 +84,18 @@
             int refPages = 400;
             AddBonusPagesByRef(ref refPages);
             Console.WriteLine(refPages); // Prints 450 (ref modifies the original variable)
+            #endregion
+
+
+            #region Question 8
+            // Write a method ReplaceArray(ref double[] prices) that replaces prices entirely with a new array { 10.0, 12.5, 15.0 }. Call it with your prices array and print prices.Length afterward.
+            void ReplaceArray(ref double[] prices)
+            {
+                prices = new double[] { 10.0, 12.5, 15.0 };
+            }
+
+            ReplaceArray(ref prices);
+            Console.WriteLine(prices.Length); // Prints 3
             #endregion
 
 
